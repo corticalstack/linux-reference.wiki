@@ -1,9 +1,15 @@
 
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+|   |   |
+|---|---|
+| man -k which  |Search the manual with the k option for search term which|
+| man -k “list directory contents”  | Search for phrase using quotes|
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
 
 man -k which&ensp;&ensp;&ensp;Search the manual with the k option for search term which\
 man -k “list directory contents”	Search for phrase using quotes\
