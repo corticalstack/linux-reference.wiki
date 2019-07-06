@@ -1,3 +1,8 @@
+<style>
+table {
+    width:100%;
+}
+</style>
 | Command | Description |
 |-----|-----|
 |ctrl+alt+t|Shortcut to open terminal window|
