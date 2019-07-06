@@ -1,8 +1,4 @@
-|<style>
-table {
-    width:100%;
-}
-</style> Command | Description |
+| Command | Description |
 |-----|-----|
 |ctrl+alt+t|Shortcut to open terminal window|
 |ctrl+d|Shortcut to close terminal window|
