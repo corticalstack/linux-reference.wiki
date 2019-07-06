@@ -84,116 +84,72 @@
 |rm *[2,3]*|Deletes anything that has a 2 or 3 in it (using regex)|
 |rm -r delfolder|Deletes directory delfolder, with -r option (recursive, delete all inside). Note r option dangerous, especially with wildcards|
 |rm -ri delfolder|Deletes directories using i (interactive) option|
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-
-			
-				
-			
-				
-				
-	
-	
-		
-			
-		
-	
-					
-					
-			
-			
-			
-	
-				
-		
-			
-						
-			
-				
-				
-			
-
-			. 
-rmdir delfolder/*			Only deletes empty directories
-cp file1 file2				Copy file1 to new file2
-cp file1 file2 destination		Copy file1 and file2 to the directory “destination”
-cp -r file* destination		Copy, using wildcard, multiple files using wildcard, note using recursive option
-cp -r destination destination2	Copy entire folder, using recursive option
-mv file1 newfile1			Rename file1 to newfile1. Also works for directories
-mv target/* .				Move everything in directory “target” to the current working directory
-mv destination2/* ~			Move everything in directory “destination2” to the home directory
-
-mv ~/Documents/target ~/Desktop/upload	Move and rename directory target to new directory upload in Desktop
-locate *.conf				locate files ending .cong
-locate -i *.conf			locate case insensitive
-locate --limit 3 *.conf		locate with limit to 3 results
-sudo updatedb				update the db used by locate – needs admin privs
-find					list all files in current working directory and below it. Note find lists files and folders
-find Documents				list all files in Documents directory and below			
-find -maxdepth 1			Show whats in current directory
-find -maxdepth 2			Show whats in current directory and 1 level down
-find . -type f				Search from current directory for only file types
-find . -maxdepth 2 -type d		Find directories to max depth of 2 including current working directory
-find . -name "file1"			Find file called file 1 starting from working directory
-find . -maxdepth 2 -iname "file1"	Search in case insensitive way with iname
-find / -name "*.txt" | head -n 5	Find first 5 files by piping to head
-sudo find / -type f -size +100k	Search for files, starting from root, that are greater than 100k, using super user so as having permissions to look in some directories  (otherwise permission denied)
-sudo find / -type f -size +100k -size -5M | wc -l	Search between 100K and 5 Mb, and pipe into word count command to get count
-
-sudo find / -type f -size -100k -o -size +5M | wc -l	Search less 100K OR greater 5Mb
-sudo find / -type f -size +3M -size -5M -exec cp {} copy_here \;	Find all files greater than 3Mb and less than 5Mb, and copy them {} to the copy_here directory. The \; indicates end of exec option
-sort words.txt				Sort file alphabetically ascending (default behaviour)
-sort words.txt -r			Sort in reverse with r option
-sort numbers.txt -n			Sort numerically
-sort numbers0-9.txt -u			Sort numerically getting unique values
-ls -l /etc | head -n 20 | sort -k 5n	Sort 1st 20 contents of etc dir by column 5 (file size) numerically
-grep e -c words.txt			using the c option count number of lines with letter e
-wc -l gadsby-manuscript.txt		Count number of lines in the text document
-grep -i gadsby gadsby-manuscript.txt	Search for text gadsby in case insensitive manner with i option
-grep -ic gadsby gadsby-manuscript.txt	Adding c option to count occurrences of text gadsby
-grep -ic "our boys" gadsby-manuscript.txt	Search for phrase enclosed in quotes
-grep e -vc gadsby-manuscript.txt	Invert the search with v option to count lines without letter e
-grep you -ci gadsby-manuscript.txt newfile2.txt	Count occurrence of word in multiple files
-
-tar -cvf jparchive.tar file*		c option indicates creation of new archive, v for verbose and give feedback, f to accept files, using a wildcard to take a copy of all files starting “file”. Note convention to use .tar extension for tar files.
-
-tar -tf jparchive.tar			Look at contents of tar archive, with t option allowing to check whats inside
-
-tar -xvf	jparchive.tar		Extract contents of tar archive
-gzip jparchive.tar			Gzip compress the tar archive
-gunzip jparchive.tar.gz		gunzip uncompress the tar archive
-bzip2 jparchive.tar			Bzip2 compress the tar archive
-bunzip2 jparchive.tar.bz2		Bunzip uncompress the tar archive
-zip jpzip.zip file1.txt file2.txt file3.txt	Using the well known zip compression (as commonly found on Windows)
-unzip jpzip.zip			Unzip the zip file
-tar -cvzf jparchive.tar.gz file[1.2]	Create tarball and gzip compress in one go using z option
-tar -xvzf jparchive.tar.gz		Uncompress using tar using the x option
-uname -o				Operating system details
-sudo yum install gcc			Install gcc package in Fedora with yum
-sudo dnf install gcc			Install gcc package in Fedora with dnf
-sudo apt-get install gcc		Install gcc package in other distros with apt-get
-bash configure				Run the script called configure
-lsb_release -a				Get linux distribution release info
-uname -m				get computer architecture eg AMD64, X86_64 etc
-dnf search / apt-cache search		Search for packages (Fedora/Ubuntu)
-dnf search "web server" | less	Search and pipe through less to make easier to read
-dnf info / apt-cache show		Give info on specified package
-dnf makecache / apt-get update	Update package cache (Fedora/Ubuntu)
-sudo dnf upgrade / sudo apt-get upgrade		Update outdated packages on system
-dnf install / apt-get install		Install package (Fedora/Ubuntu)
-apt remove / dnf remove		Remove packages (keep configuration files)
-apt purge				Remove packages and configuration (No DNf alternative)
-sudo apt-get autoremove / dnf autoremove	Remove dangling dependencies
-sudo apt-get clean / dnf clean packages	Remove cached packages
-ps aux					List host processes
-curl localhost:8080			Test local host network
-
+|rmdir delfolder/*|Only deletes empty directories|
+|cp file1 file2|Copy file1 to new file2|
+|cp file1 file2 destination|Copy file1 and file2 to the directory “destination”|
+|cp -r file* destination|Copy, using wildcard, multiple files using wildcard, note using recursive option|
+|cp -r destination destination2|Copy entire folder, using recursive option|
+|mv file1 newfile1|Rename file1 to newfile1. Also works for directories|
+|mv target/* .|Move everything in directory “target” to the current working directory|
+|mv destination2/* ~|Move everything in directory “destination2” to the home directory|
+|mv ~/Documents/target ~/Desktop/upload|Move and rename directory target to new directory upload in Desktop|
+|locate *.conf|locate files ending .cong|
+|locate -i *.conf|locate case insensitive|
+|locate --limit 3 *.conf|locate with limit to 3 results|
+|sudo updatedb|update the db used by locate – needs admin privs|
+|find|list all files in current working directory and below it. Note find lists files and folders|				
+|find Documents|list all files in Documents directory and below|
+|find -maxdepth 1|Show whats in current directory|
+|find -maxdepth 2|Show whats in current directory and 1 level down|			
+|find . -type f|Search from current directory for only file types|
+|find . -maxdepth 2 -type d|Find directories to max depth of 2 including current working directory|
+|find . -name "file1"|Find file called file 1 starting from working directory|
+|find . -maxdepth 2 -iname "file1"|Search in case insensitive way with iname|
+|find / -name "*.txt" | head -n 5|Find first 5 files by piping to head|
+|sudo find / -type f -size +100k|Search for files, starting from root, that are greater than 100k, using super user so as having permissions to look in some directories  (otherwise permission denied)|
+|sudo find / -type f -size +100k -size -5M | wc -l|Search between 100K and 5 Mb, and pipe into word count command to get count|
+|sudo find / -type f -size -100k -o -size +5M \| wc -l|Search less 100K OR greater 5Mb|
+|sudo find / -type f -size +3M -size -5M -exec cp {} copy_here \\;|Find all files greater than 3Mb and less than 5Mb, and copy them {} to the copy_here directory. The \; indicates end of exec option|
+|sort words.txt|Sort file alphabetically ascending (default behaviour)|
+|sort words.txt -r|Sort in reverse with r option|
+|sort numbers.txt -n|Sort numerically|
+|sort numbers0-9.txt -u|Sort numerically getting unique values|
+|ls -l /etc \| head -n 20 \| sort -k 5n|Sort 1st 20 contents of etc dir by column 5 (file size) numerically|
+|grep e -c words.txt|using the c option count number of lines with letter e|
+|wc -l gadsby-manuscript.txt|Count number of lines in the text document|
+|grep -i gadsby gadsby-manuscript.txt|Search for text gadsby in case insensitive manner with i option|
+|grep -ic gadsby gadsby-manuscript.txt|Adding c option to count occurrences of text gadsby|
+|grep -ic "our boys" gadsby-manuscript.txt|Search for phrase enclosed in quotes|
+|grep e -vc gadsby-manuscript.txt|Invert the search with v option to count lines without letter e|
+|grep you -ci gadsby-manuscript.txt newfile2.txt|Count occurrence of word in multiple files|
+|tar -cvf jparchive.tar file*|c option indicates creation of new archive, v for verbose and give feedback, f to accept files, using a wildcard to take a copy of all files starting “file”. Note convention to use .tar extension for tar files|
+|tar -tf jparchive.tar|Look at contents of tar archive, with t option allowing to check whats inside|
+|tar -xvf jparchive.tar|Extract contents of tar archive|
+|gzip jparchive.tar|Gzip compress the tar archive|
+|gunzip jparchive.tar.gz|gunzip uncompress the tar archive|
+|bzip2 jparchive.tar|Bzip2 compress the tar archive|
+|bunzip2 jparchive.tar.bz2|Bunzip uncompress the tar archive|
+|zip jpzip.zip file1.txt file2.txt file3.txt|Using the well known zip compression (as commonly found on Windows)|
+|unzip jpzip.zip|Unzip the zip file|
+|tar -cvzf jparchive.tar.gz file[1.2]|Create tarball and gzip compress in one go using z option|
+|tar -xvzf jparchive.tar.gz|Uncompress using tar using the x option|
+|uname -o|Operating system details|
+|sudo yum install gcc|Install gcc package in Fedora with yum|
+|sudo dnf install gcc|Install gcc package in Fedora with dnf|
+|sudo apt-get install gcc|Install gcc package in other distros with apt-get|
+|bash configure|Run the script called configure|
+|lsb_release -a|Get linux distribution release info|
+|uname -m|get computer architecture eg AMD64, X86_64 etc|
+|dnf search / apt-cache search|Search for packages (Fedora/Ubuntu)|
+|dnf search "web server" \| less|Search and pipe through less to make easier to read|			
+|dnf info / apt-cache show|Give info on specified package|							
+|dnf makecache / apt-get update|Update package cache (Fedora/Ubuntu)|		
+|sudo dnf upgrade / sudo apt-get upgrade|Update outdated packages on system|				
+|dnf install / apt-get install|Install package (Fedora/Ubuntu)|				
+|apt remove / dnf remove|Remove packages (keep configuration files)|
+|apt purge|Remove packages and configuration (No DNf alternative)|
+|sudo apt-get autoremove / dnf autoremove|Remove dangling dependencies|
+|sudo apt-get clean / dnf clean packages|Remove cached packages|
+|pip list|List installed packages|
+|ps aux|List host processes|
+|curl localhost:8080|Test local host network|
