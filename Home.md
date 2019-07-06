@@ -52,17 +52,15 @@
 |ls file[0-9].txt|List files with prefix file and suffix is digit 0 to 9 e.g. file1.txt. Reg expr for options between []|
 |ls -lF / | grep opt|list with grep to filter for opt directory|
 |ls Documents/ Downloads/ Pictures/|List contents of multiple directories|
-
+|||
+|||
+|||
+|||
+|||
+|||
+|||
 					
-				
-					
-					
-					
-					
-					
-					
-					
-			
+		
 			
  	
 ls -l /etc | head -n 20		List contents of etc directory, showing first 20 by piping to head
