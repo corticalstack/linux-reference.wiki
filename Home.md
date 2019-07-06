@@ -1,4 +1,4 @@
-`man -k which`				Search the manual with the k option for search term which\
+man -k which&ensp;Search the manual with the k option for search term which\
 man -k “list directory contents”	Search for phrase using quotes\
 man 1 which				Open manual section 1 page which\ 
 man which				If something in section 1 you can actually skip specifying input 1
