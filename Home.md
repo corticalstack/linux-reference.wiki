@@ -52,6 +52,7 @@
 |ls -lF / | grep opt|List with grep to filter for opt directory|
 |ls Documents/ Downloads/ Pictures/|List contents of multiple directories|
 |ls -l /etc | head -n 20|List contents of etc directory, showing first 20 by piping to head|
+|ls -l /usr/bin/python*|List Python versions|
 |cd|change directory|
 |cd /home/JP/Downloads|Using absolute path|
 |cd Downloads|Change directory using relative path|
@@ -133,6 +134,8 @@
 |tar -cvzf jparchive.tar.gz file[1.2]|Create tarball and gzip compress in one go using z option|
 |tar -xvzf jparchive.tar.gz|Uncompress using tar using the x option|
 |uname -o|Operating system details|
+|sudo apt update|update packages|
+|sudo apt upgrade|upgrade packages|
 |sudo yum install gcc|Install gcc package in Fedora with yum|
 |sudo dnf install gcc|Install gcc package in Fedora with dnf|
 |sudo apt-get install gcc|Install gcc package in other distros with apt-get|
