@@ -32,47 +32,39 @@
 |date –universal|date in UTC, with option in long form|
 |date –help|Get help for command|
 |date | cut --delimiter " " --field 1|Pipe date stdout to cut stdin|
-|ls -lh|List directory contents long format, human readable (options l & h)|
 |whoamI||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+|sudo bash||
+|ping – c 3 www.google.com||
+|nslookup Mint19||
+|hostnamectl||
+|ifconfig -a||
+|apt update||
+|apt install open-vm-tools-desktop||
+|pwd|print working directory|
+|ls|list directory|
+|ls -lh|List directory contents long format, human readable (options l & h)|
+|ls ~|list home directory for current user|
+|ls -F|list with classify|
+|ls -l|list using long form format|
+|ls -a|List showing hidden files|
+|ls *|List contents of all directories within current directory|
+|ls D*|List contents of directories starting D within current directory. Use ? when you want to create pattern but care about length|
+|ls file[0-9].txt|List files with prefix file and suffix is digit 0 to 9 e.g. file1.txt. Reg expr for options between []|
+|ls -lF / | grep opt|list with grep to filter for opt directory|
+|ls Documents/ Downloads/ Pictures/|List contents of multiple directories|
 
+					
+				
+					
+					
+					
+					
 					
 					
 					
 			
-					
-					
-
-sudo bash
-ping – c 3 www.google.com
-apt update
-apt install open-vm-tools-desktop
-hostnamectl
-nslookup Mint19
-ifconfig -a
-pwd					print working directory
-ls					list directory
-ls ~					list home directory for current user
-ls -F					list with classify
-ls -l					list using long form format
-ls -a					List showing hidden files
-ls *					List contents of all directories within current directory
-ls D*					List contents of directories starting D within current directory. Use ? when you want to create pattern but care about length
-ls file[0-9].txt			List files with prefix file and suffix is digit 0 to 9 e.g. file1.txt. Reg expr for options between []
-ls -lF / | grep opt			list with grep to filter for opt directory
-ls Documents/ Downloads/ Pictures/ 	List contents of multiple directories
+			
+ 	
 ls -l /etc | head -n 20		List contents of etc directory, showing first 20 by piping to head
 cd					change directory
 cd /home/JP/Downloads			Using absolute path
