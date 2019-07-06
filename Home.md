@@ -1,49 +1,60 @@
 
 |   |   |
 |---|---|
-| man -k which  |Search the manual with the k option for search term which|
-| man -k “list directory contents”  | Search for phrase using quotes|
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
+|Ctrl+alt+t|Shortcut to open terminal window|
+|Ctrl+d|Shortcut to close terminal window|
+|exit|Close terminal|
+|clear|clean up terminal|
+|ctrl+l|shortcut to clear the terminal|
+|up and down arrow keys|Cycle through commands issued|
+|history|Shows history of previous commands|
+|!11|Runs 11th command in the history|
+|!!|Run the most recent command again|
+|history -c; history -w|Clear command history and write changes to make permanent|
+|man -k which|Search the manual with the k option for search term which|
+|man -k “list directory contents”|Search for phrase using quotes|
+|man 1 which|Open manual section 1 page which|
+|man which|If something in section 1 you can actually skip specifying input 1|
+|man -k print \| grep files|Search for print and pipe to grep to filter on files keyword|
+|Echo Hello||
+|Echo $PATH|Show shell path|
+|cal|current month calendar with current day highlighted|
+|cal 2019|cal with current year|
+|cal 12 2019|Cal with example multiple input|
+|cal -y|run cal command with y option (current year)|
+|cat 1> output.txt|concatenate, with redirect of standard output (1) to file output.txt|
+|cat > output.txt|Note you don’t have to put the 1 to identify stdout|
+|cat -k 2>> error.txt|Redirect stderr with append|
+|cat < input.txt|Use input file for stdin, not you don’t need 0 as stdin the only input|
+|which cal|which folder is the command cal stored in|
+|date|current date|
+|date -u|date in UTC|
+|date –universal|date in UTC, with option in long form|
+|date –help|Get help for command|
+|date | cut --delimiter " " --field 1|Pipe date stdout to cut stdin|
+|ls -lh|List directory contents long format, human readable (options l & h)|
+|whoamI||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
+|||
 
-man -k which&ensp;&ensp;&ensp;Search the manual with the k option for search term which\
-man -k “list directory contents”	Search for phrase using quotes\
-man 1 which				Open manual section 1 page which\ 
-man which				If something in section 1 you can actually skip specifying input 1
-man -k print | grep files		Search for print and pipe to grep to filter on files keyword
-Ctrl+alt+t				Shortcut to open terminal window
-Ctrl+d					Shortcut to close terminal window
-Echo Hello		
-Echo $PATH				Show shell path
-cal					current month calendar with current day highlighted
-cal 2019				cal with current year
-cal 12 2019				Cal with example multiple input
-cal -y					run cal command with y option (current year)
-cat 1> output.txt			concatenate, with redirect of standard output (1) to file output,txt
-cat > output.txt			Note you don’t have to put the 1 to identify stdout
-cat -k 2>> error.txt			Redirect stderr with append
-cat < input.txt			Use input file for stdin, not you don’t need 0 as stdin the only input
-which cal				which folder is the command cal stored in
-date					current date
-date -u					date in UTC
-date –universal			date in UTC, with option in long form
-date –help				Get help for command
-date | cut --delimiter " " --field 1	Pipe date stdout to cut stdin
-clear					clean up terminal 
-ctrl+l					shortcut to clear the terminal
-up and down arrows			Cycle through commands issued
-history					Shows history of previous commands
-!11					Runs 11th command in the history
-!!					Run the most recent command again
-history -c; history -w			Clear command history and write changes to make permanent
-exit					Close terminal
-ls -lh					List directory contents long format, human readable (options l & h)
-whoamI
+					
+					
+					
+			
+					
+					
+
 sudo bash
 ping – c 3 www.google.com
 apt update
