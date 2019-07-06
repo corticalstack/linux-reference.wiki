@@ -1,35 +1,35 @@
 
-|   |   |
+| Command | Description |
 |---|---|
-|Ctrl+alt+t|Shortcut to open terminal window|
-|Ctrl+d|Shortcut to close terminal window|
+|ctrl+alt+t|Shortcut to open terminal window|
+|ctrl+d|Shortcut to close terminal window|
 |exit|Close terminal|
-|clear|clean up terminal|
-|ctrl+l|shortcut to clear the terminal|
-|up and down arrow keys|Cycle through commands issued|
+|clear|Clean up terminal|
+|ctrl+l|Shortcut to clear the terminal|
+|Up and down arrow keys|Cycle through commands issued|
 |history|Shows history of previous commands|
 |!11|Runs 11th command in the history|
 |!!|Run the most recent command again|
 |history -c; history -w|Clear command history and write changes to make permanent|
 |man -k which|Search the manual with the k option for search term which|
-|man -k “list directory contents”|Search for phrase using quotes|
+|man -k "list directory contents"|Search for phrase using quotes|
 |man 1 which|Open manual section 1 page which|
 |man which|If something in section 1 you can actually skip specifying input 1|
 |man -k print \| grep files|Search for print and pipe to grep to filter on files keyword|
-|Echo Hello||
-|Echo $PATH|Show shell path|
-|cal|current month calendar with current day highlighted|
-|cal 2019|cal with current year|
+|echo Hello||
+|echo $PATH|Show shell path|
+|cal|Current month calendar with current day highlighted|
+|cal 2019|Cal with current year|
 |cal 12 2019|Cal with example multiple input|
-|cal -y|run cal command with y option (current year)|
-|cat 1> output.txt|concatenate, with redirect of standard output (1) to file output.txt|
+|cal -y|Run cal command with y option (current year)|
+|cat 1> output.txt|Concatenate, with redirect of standard output (1) to file output.txt|
 |cat > output.txt|Note you don’t have to put the 1 to identify stdout|
 |cat -k 2>> error.txt|Redirect stderr with append|
 |cat < input.txt|Use input file for stdin, not you don’t need 0 as stdin the only input|
-|which cal|which folder is the command cal stored in|
-|date|current date|
-|date -u|date in UTC|
-|date –universal|date in UTC, with option in long form|
+|which cal|Which folder is the command cal stored in|
+|date|Current date|
+|date -u|Date in UTC|
+|date –universal|Date in UTC, with option in long form|
 |date –help|Get help for command|
 |date | cut --delimiter " " --field 1|Pipe date stdout to cut stdin|
 |whoamI||
@@ -40,17 +40,17 @@
 |ifconfig -a||
 |apt update||
 |apt install open-vm-tools-desktop||
-|pwd|print working directory|
-|ls|list directory|
+|pwd|Print working directory|
+|ls|List directory|
 |ls -lh|List directory contents long format, human readable (options l & h)|
-|ls ~|list home directory for current user|
-|ls -F|list with classify|
-|ls -l|list using long form format|
+|ls ~|List home directory for current user|
+|ls -F|List with classify|
+|ls -l|List using long form format|
 |ls -a|List showing hidden files|
 |ls *|List contents of all directories within current directory|
 |ls D*|List contents of directories starting D within current directory. Use ? when you want to create pattern but care about length|
 |ls file[0-9].txt|List files with prefix file and suffix is digit 0 to 9 e.g. file1.txt. Reg expr for options between []|
-|ls -lF / | grep opt|list with grep to filter for opt directory|
+|ls -lF / | grep opt|List with grep to filter for opt directory|
 |ls Documents/ Downloads/ Pictures/|List contents of multiple directories|
 |ls -l /etc | head -n 20|List contents of etc directory, showing first 20 by piping to head|
 |cd|change directory|
@@ -93,12 +93,12 @@
 |mv target/* .|Move everything in directory “target” to the current working directory|
 |mv destination2/* ~|Move everything in directory “destination2” to the home directory|
 |mv ~/Documents/target ~/Desktop/upload|Move and rename directory target to new directory upload in Desktop|
-|locate *.conf|locate files ending .cong|
-|locate -i *.conf|locate case insensitive|
-|locate --limit 3 *.conf|locate with limit to 3 results|
-|sudo updatedb|update the db used by locate – needs admin privs|
-|find|list all files in current working directory and below it. Note find lists files and folders|				
-|find Documents|list all files in Documents directory and below|
+|locate *.conf|Locate files ending .cong|
+|locate -i *.conf|Locate case insensitive|
+|locate --limit 3 *.conf|Locate with limit to 3 results|
+|sudo updatedb|Update the db used by locate – needs admin privs|
+|find|List all files in current working directory and below it. Note find lists files and folders|				
+|find Documents|List all files in Documents directory and below|
 |find -maxdepth 1|Show whats in current directory|
 |find -maxdepth 2|Show whats in current directory and 1 level down|			
 |find . -type f|Search from current directory for only file types|
@@ -115,7 +115,7 @@
 |sort numbers.txt -n|Sort numerically|
 |sort numbers0-9.txt -u|Sort numerically getting unique values|
 |ls -l /etc \| head -n 20 \| sort -k 5n|Sort 1st 20 contents of etc dir by column 5 (file size) numerically|
-|grep e -c words.txt|using the c option count number of lines with letter e|
+|grep e -c words.txt|Using the c option count number of lines with letter e|
 |wc -l gadsby-manuscript.txt|Count number of lines in the text document|
 |grep -i gadsby gadsby-manuscript.txt|Search for text gadsby in case insensitive manner with i option|
 |grep -ic gadsby gadsby-manuscript.txt|Adding c option to count occurrences of text gadsby|
