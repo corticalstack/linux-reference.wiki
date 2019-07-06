@@ -52,6 +52,38 @@
 |ls file[0-9].txt|List files with prefix file and suffix is digit 0 to 9 e.g. file1.txt. Reg expr for options between []|
 |ls -lF / | grep opt|list with grep to filter for opt directory|
 |ls Documents/ Downloads/ Pictures/|List contents of multiple directories|
+|ls -l /etc | head -n 20|List contents of etc directory, showing first 20 by piping to head|
+|cd|change directory|
+|cd /home/JP/Downloads|Using absolute path|
+|cd Downloads|Change directory using relative path|
+|cd ~|Change directory to home directory|
+|cd|Change directory to home directory (default behaviour for cd)|
+|cd /|Jump to base directory of system|
+|cd ~/Desktop|Jump to my desktop directory|					
+|file Shakespeare.txt|Get file information for file, including type, resolution and bit encoding (if image)|
+|touch newfile|Create a new file|
+|cat file1.txt|Concatenate and output to std output- can be used to quickly check file contents|
+|cat file1.txt file2.txt > newfile.txt|Concatenate 2 files and redirect to a new file|
+|cat file[1-5].txt > newfile2.txt|Concatenate 5 files, using wildcard, into a new file|
+|cat file[1-5].txt | head -n 2|Concatenate 5 files and pipe to head, showing only first 2 lines|
+|cat file[1-5].txt | tail -n 2|Concatenate 5 files and pipe to tail, showing only last 2 lines|
+|head -n 20 /etc/cups/cups-browsed.conf|Use head directly to show first 20 lines|
+|head -n 20 /etc/cups/cups-browsed.conf \| tail -n 3|Use head piping to tail to cut out lines 18, 19 and 20|
+|tac|Like cat, but reverses file vertically|
+|rev|Reverses lines character wise|
+|rev file[1-5].txt|Concatenate 5 files, keep vertical order but reverse line characters|
+|less newfile.txt|Like cat but allows you to page through file (esp. useful for long input)|
+|find / "*.txt" \| less|Can pipe into less to page through long lists|
+|touch folder{1..10}/file{1..100}|In folders 1 to 10 create 100 files|
+|mkdir newdir|Make a directory called newdir|
+|mkdir -p /family/pics/sum19|Make directory sum19, including any directories in path if they don’t exist|
+|mkdir delfolder{1..3}|Make 3 folders using brace expansion|
+|rm|Delete files or directories|
+|rm deleteme hello.txt|Deletes multiple files|
+|rm *.txt|Deletes all files ending .txt as wildcard used|
+|rm *[2,3]*|Deletes anything that has a 2 or 3 in it (using regex)|
+|rm -r delfolder|Deletes directory delfolder, with -r option (recursive, delete all inside). Note r option dangerous, especially with wildcards|
+|rm -ri delfolder|Deletes directories using i (interactive) option|
 |||
 |||
 |||
@@ -59,43 +91,38 @@
 |||
 |||
 |||
-					
+|||
+|||
+|||
+|||
+
+			
+				
+			
+				
+				
+	
+	
 		
 			
- 	
-ls -l /etc | head -n 20		List contents of etc directory, showing first 20 by piping to head
-cd					change directory
-cd /home/JP/Downloads			Using absolute path
-cd Downloads				Change directory using relative path
-cd ~					Change directory to home directory
-cd					Change directory to home directory (default behaviour for cd)
-cd /					Jump to base directory of system
-cd ~/Desktop				Jump to my desktop directory
-file Shakespeare.txt			Get file information for file, including type, resolution and bit encoding (if image)
-touch newfile				Create a new file
-cat file1.txt				Concatenate and output to std output- can be used to quickly check file contents
-cat file1.txt file2.txt > newfile.txt	Concatenate 2 files and redirect to a new file
-cat file[1-5].txt > newfile2.txt	Concatenate 5 files, using wildcard, into a new file
-cat file[1-5].txt | head -n 2		Concatenate 5 files and pipe to head, showing only first 2 lines
-cat file[1-5].txt | tail -n 2		Concatenate 5 files and pipe to tail, showing only last 2 lines	
-head -n 20 /etc/cups/cups-browsed.conf		Use head directly to show first 20 lines
-head -n 20 /etc/cups/cups-browsed.conf | tail -n 3	Use head piping to tail to cut out lines 18, 19 and 20
-tac					Like cat, but reverses file vertically
-rev					Reverses lines character wise
-rev file[1-5].txt			Concatenate 5 files, keep vertical order but reverse line characters
-less newfile.txt			Like cat but allows you to page through file (esp. useful for long input)
-find / "*.txt" | less			Can pipe into less to page through long lists
-touch folder{1..10}/file{1..100}	In folders 1 to 10 create 100 files
-mkdir newdir				Make a directory called newdir
-mkdir -p /family/pics/sum19		Make directory sum19, including any directories in path if they don’t exist
-mkdir delfolder{1..3}			Make 3 folders using brace expansion
-rm					Delete files or directories	
-rm deleteme hello.txt			Deletes multiple files
-rm *.txt				Deletes all files ending .txt as wildcard used
-rm *[2,3]*				Deletes anything that has a 2 or 3 in it (using regex)
-rm -r delfolder			Deletes directory delfolder, with -r option (recursive, delete all inside). Note r option dangerous, especially with wildcards
+		
+	
+					
+					
+			
+			
+			
+	
+				
+		
+			
+						
+			
+				
+				
+			
 
-rm -ri delfolder			Deletes directories using i (interactive) option. 
+			. 
 rmdir delfolder/*			Only deletes empty directories
 cp file1 file2				Copy file1 to new file2
 cp file1 file2 destination		Copy file1 and file2 to the directory “destination”
