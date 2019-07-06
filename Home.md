@@ -150,6 +150,7 @@
 |apt purge|Remove packages and configuration (No DNf alternative)|
 |sudo apt-get autoremove / dnf autoremove|Remove dangling dependencies|
 |sudo apt-get clean / dnf clean packages|Remove cached packages|
+|pip install numpy|Using standard Python package manager pip, install numpy|
 |pip list|List installed packages|
 |ps aux|List host processes|
 |curl localhost:8080|Test local host network|
