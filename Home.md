@@ -181,5 +181,17 @@
 |https://crontab-generator.org/|Online crontab syntax generator|
 |grep CRON /var/log/syslog|View cron jobs in log file|
 |ssh user"at sign"ip address|SSH secure shell into target system as specified user|
+|sudo ufw allow OpenSSH|Allow SSH on firewall|
+|sudo ufw enable |Enable firewall|
+|wget -c <filename>|Get a web file, with -c continue parameter|
+|source pypyenv/bin/activate|Activate a virtualenv|
+|deactivate|Exit a virtual environment|
+|sudo systemctl start <service>|Start a system service|
+|sudo systemctl enable|Enable a system service|
+|sudo systemctl restart nginx|Restart the nginx service|
+|./myscripts/myscript.sh|Execute a bash script in specified folder|
+|chmod u+x deploy.sh||
+
+
 
 
