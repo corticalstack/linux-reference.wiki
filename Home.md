@@ -180,6 +180,6 @@
 |https://crontab.guru/|Online crontab syntax generator|
 |https://crontab-generator.org/|Online crontab syntax generator|
 |grep CRON /var/log/syslog|View cron jobs in log file|
-|ssh <user>"at sign"<ip address>|SSH secure shell into target system as specified user|
+|ssh user"at sign"ip address|SSH secure shell into target system as specified user|
 
 
