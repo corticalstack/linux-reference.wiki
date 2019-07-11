@@ -156,3 +156,29 @@
 |pip list|List installed packages|
 |ps aux|List host processes|
 |curl localhost:8080|Test local host network|
+|crontab -l|List contents of crontab file of current user|
+|crontab -e|Edit crontab file of current user|
+|crontab -u ostechnix -e|Edit the crontab file of another user, for e.g. ostechnix|
+|* * * * * <command-to-execute>|Run a cronjob every minute|
+|*/5 * * * * <command-to-execute>|Run a cronjob every 5th minute|
+|*/15 * * * * <command-to-execute>|Run a cron job every quarter hours (15 minutes)|
+|30 * * * * <command-to-execute>|Run a cron job every hour at minute 30|
+|0,5,10 * * * * <command-to-execute>|Run a cron job every hour, at minute 0, 5 and 10|
+|*/30 * * * * <command-to-execute>|Run a cron job every half hour, at minute 30|
+|0 * * * * <command-to-execute>|Run a cron job every hour, at minute 0|
+|0 */2 * * * <command-to-execute>|Run a cron job every 2 hours|
+|0 0 * * * <command-to-execute>|Run a cron job every day at 00:00|
+|0 3 * * * <command-to-execute>|Run a cron job every day at 03:00|
+|0 0 * * SUN <command-to-execute>|Run a cron job every Sunday|
+|0 0 * * 1-5 <command-to-execute>|Run a cron job every week day, Mon-Fri, starting 00:00|
+|0 0 1 * * <command-to-execute>|Run a cron job every month, starting 00:00|
+|15 16 1 * * <command-to-execute>|Run a cron job at 16:15 on day 1 of month|
+|0 0 1 */3 * <command-to-execute>|Run a cron job every quarter i.e.day 1 every 3rd month|
+|5 0 * 4 * <command-to-execute>|Run a cron job at 00:05 in April|
+|crontab -r|Remove all cron jobs for a user|
+|man crontab|Check man pages
+|https://crontab.guru/|Online crontab syntax generator|
+|https://crontab-generator.org/|Online crontab syntax generator|
+|grep CRON /var/log/syslog|View cron jobs in log file|
+
+
