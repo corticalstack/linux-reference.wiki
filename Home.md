@@ -178,6 +178,8 @@
 |0 0 1 */3 * <command-to-execute>|Run a cron job every quarter i.e.day 1 every 3rd month|
 |5 0 * 4 * <command-to-execute>|Run a cron job at 00:05 in April|
 |crontab -r|Remove all cron jobs for a user|
+|ps -o pid,sess,cmd afx | egrep -A20 "( |/)cron( -f)?$"|List running cron jobs in readable format. First column is PID, second is Session ID and third is the command started by cron|
+|pkill -s 4289||
 |man crontab|Check man pages
 |https://crontab.guru/|Online crontab syntax generator|
 |https://crontab-generator.org/|Online crontab syntax generator|
