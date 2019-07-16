@@ -157,6 +157,7 @@
 |ps aux|List host processes|
 |curl localhost:8080|Test local host network|
 |pgrep cron|Check if cron daemon is running - will return number if it is|
+|sudo service cron start|Start the cron service|
 |crontab -l|List contents of crontab file of current user|
 |crontab -e|Edit crontab file of current user|
 |crontab -u ostechnix -e|Edit the crontab file of another user, for e.g. ostechnix|
