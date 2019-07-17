@@ -195,6 +195,7 @@
 |sudo systemctl restart nginx|Restart the nginx service|
 |./myscripts/myscript.sh|Execute a bash script in specified folder|
 |chmod u+x deploy.sh||
+|scp -r ubuntu@opportunities.genlots.com:/home/ubuntu/Desktop/opportunities.xlsx /home/jp|Copy file on remote server to local directory|
 
 
 
