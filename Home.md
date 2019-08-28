@@ -6,6 +6,7 @@
 |clear|Clean up terminal|
 |ctrl+l|Shortcut to clear the terminal|
 |Up and down arrow keys|Cycle through commands issued|
+|sudo -i|Go sudo interactive mode. Type exit to leave|
 |history|Shows history of previous commands|
 |!11|Runs 11th command in the history|
 |!!|Run the most recent command again|
