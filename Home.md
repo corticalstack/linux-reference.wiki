@@ -199,6 +199,7 @@
 |scp -r ubuntu@opportunities.genlots.com:/home/ubuntu/Desktop/opportunities.xlsx /home/jp|Copy file on remote server to local directory|
 |lsblk|List block storage devices|
 |mke2fs /dev/xvdb|Create file system. You can then mount the volume into a folder on Linux|
+|mount /dev/xvdb /mnt|Mount volume on /mnt folder|
 
 
 
