@@ -155,6 +155,7 @@
 |sudo apt-get clean / dnf clean packages|Remove cached packages|
 |pip install numpy|Using standard Python package manager pip, install numpy|
 |pip list|List installed packages|
+|pip3 install -U git+https://github.com/OrganicIrradiation/scholarly.git|Install from GitHub|
 |ps aux|List host processes|
 |curl localhost:8080|Test local host network|
 |pgrep cron|Check if cron daemon is running - will return number if it is|
