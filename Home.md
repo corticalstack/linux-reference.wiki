@@ -202,6 +202,7 @@
 |mke2fs /dev/xvdb|Create file system. You can then mount the volume into a folder on Linux|
 |mount /dev/xvdb /mnt|Mount volume on /mnt folder|
 |umount /mnt|Unmount volume|
+|sudo vmhgfs-fuse .host:/ /mnt/ -o allow_other -o uid=1000|Mount shared folder for VM|
 
 
 
